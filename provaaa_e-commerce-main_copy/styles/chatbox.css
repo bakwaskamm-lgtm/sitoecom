@@ -1,0 +1,70 @@
+#chatWidget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    max-height: 400px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+#chatHeader {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#chatHeader span {
+    cursor: pointer;
+}
+
+#chatContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+#chatBox {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+#chatInput {
+    display: flex;
+    gap: 5px;
+}
+
+#chatInput input {
+    flex: 1;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#chatInput button {
+    padding: 5px 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#chatInput button:hover {
+    background: #0056b3;
+}
